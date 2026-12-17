@@ -44,19 +44,33 @@ Geographic assignments and reporting lifecycles were simulated for methodologica
 
 ```mermaid
 flowchart TD
-    A[Historical Medical Examiner Records] --> B[Data Cleaning and Preprocessing]
+    A[Historical Medical Examiner Records] --> B[Data Cleaning, Preprocessing and Integration]
     B --> C[Standardized Historical Dataset]
-    C --> D[Retrospective Modeling and Evaluation]
+
+    C --> D[Finalized Event Records]
     C --> E[Simulated Reporting Stream]
-    E --> F[Substance Extraction and Normalization]
-    F --> G[Event Linkage and Versioning]
-    G --> H[Incremental Analytical Updates]
-    D --> I[Selected Models and Thresholds]
-    I --> J[Receipt-Time Operational Replay]
-    H --> J
-    J --> K[Detection and Forecasting]
-    K --> L[Alert Qualification]
-    L --> M[Qualified Alerts]
+
+    subgraph HIST[Retrospective Pipeline]
+        D --> F[Substance Extraction and Normalization]
+        F --> G[Feature Engineering]
+        G --> H[Historical Analytical Views]
+        H --> I[Eight Analytical Objectives]
+        I --> J[Model Comparison and Threshold Calibration]
+        J --> K[Final Model Selection]
+        K --> L[Independent Holdout Evaluation]
+    end
+
+    subgraph OPER[Operational Pipeline]
+        E --> M[Substance Extraction and Normalization]
+        M --> N[Event Linkage and Versioning]
+        N --> O[Feature Engineering and Incremental Updates]
+        O --> P[Receipt-Time Analytical Views]
+        P --> Q[Eight Analytical Objectives]
+        Q --> R[Development Operational Evaluation]
+        Q --> S[Alert Reassessment and Revision History]
+        O --> T[Fixed-Lag Analytical Views]
+        T --> U[Reporting Delay Evaluation]
+    end
 ```
 
 ## Analytical Objectives
