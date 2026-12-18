@@ -340,4 +340,6 @@ Potential areas for continued development include:
 - [Complete Collaborative Repository](https://github.com/mvinai/overdose-surveillance-capstone)
 - [Historical Surveillance and Modeling Pipeline](https://github.com/mvinai/overdose-surveillance-capstone/tree/main/leah_historical)
 - [Shared System Architecture](https://github.com/mvinai/overdose-surveillance-capstone/blob/main/docs/ARCHITECTURE.md)
-The complete collaborative codebase is available in the [original team repository](https://github.com/mvinai/overdose-surveillance-capstone).
+- [Project Posters and Dashboard Mockups](./visuals)
+
+
