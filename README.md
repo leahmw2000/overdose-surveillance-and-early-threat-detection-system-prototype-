@@ -25,7 +25,6 @@ I developed the historical data surveillance and modeling pipeline, including:
 - Multi-horizon time-series forecasting.
 - Geographic hotspot detection using simulated locations.
 - Alert qualification and evaluation of detection accuracy and false alert burden across retrospective and simulated reporting clocks.
-- Evaluation of detection accuracy and false alert burden across retrospective and simulated reporting clocks.
 - Development of dashboard-ready analytical outputs.
 
 ## Data Sources
@@ -169,7 +168,7 @@ The pipeline applies objective-specific statistical, machine learning, deep lear
 | Spatiotemporal Analysis | Spatial Scan, Prospective Space-Time Scan, ST-DBSCAN |
 | Model Selection | Multi-objective evaluation, Pareto analysis |
 
-These represent the documented candidate method pools, rather than only the models selected for the final pipeline.
+These represent the documented candidate method pools, not the models selected for the final pipeline.
 
 ### Selected Models and Methods
 
